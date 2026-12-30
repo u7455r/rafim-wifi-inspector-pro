@@ -1,11 +1,11 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -e
 
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+
 pkg install bash iproute2 curl inetutils -y
 
 mkdir -p "$HOME/.local/bin"
-
-ROOT="$(cd "$(dirname "$0")" && pwd)"
 
 chmod +x "$ROOT/toolkit.sh"
 
